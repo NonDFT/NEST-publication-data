@@ -1,0 +1,6 @@
+O2, R = 1.208 Angstrom, svwn/cc-pVTZ
+Scheme                   1Delta_g   1Sigma_g+   1Sigma_u-
+Spin-adapted TDA         0.895392    1.952746   -2.355841
+Spin-unpolarized         0.905235    1.952746   -2.585878
+NT-TDA                   0.888222    1.936020    7.066005
+Job End Time: Tue Jul 21 20:11:33 CST 2026

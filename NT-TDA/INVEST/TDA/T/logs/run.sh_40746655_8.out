@@ -1,0 +1,10 @@
+
+=== Task 8: start ===
+Input file: xyz/8.xyz
+Output file: result_8.csv
+Task 8: Running RKS...
+Task 8: RKS converged. Proceeding to triplet TDDFT...
+Task 8: TDDFT time = 2259.729573 s
+=== Task 8 completed successfully. ===
+Results saved to result_8.csv
+Job End Time: Tue Jul 14 10:22:13 CST 2026

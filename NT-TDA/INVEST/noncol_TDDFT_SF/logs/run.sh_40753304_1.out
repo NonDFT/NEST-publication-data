@@ -1,0 +1,36 @@
+
+=== Task 1: start ===
+Input file: xyz/1.xyz
+Output file: result_1.csv
+Task 1: Running standard UKS calculation...
+Task 1: UKS converged; starting SA-SF-TDA.
+Task 1: SA-SF-TDA time = 2185.496864 s
+Excited State   1:     -1.12106 eV   <S^2>: 0.0196
+      45a ->   44b      1.00094
+Excited State   2:     -0.23459 eV   <S^2>: 0.0906
+      42a ->   48b     -0.10404
+      43a ->   47b     -0.10406
+      44a ->   44b      0.71607
+      45a ->   45b     -0.71266
+Excited State   3:      0.00010 eV   <S^2>: 2.0631
+      44a ->   44b      0.70677
+      45a ->   45b      0.70413
+Excited State   4:      1.32676 eV   <S^2>: 1.0249
+      45a ->   47b     -0.99076
+Excited State   5:      1.32678 eV   <S^2>: 1.0249
+      45a ->   48b      0.99076
+Excited State   6:      1.97818 eV   <S^2>: 1.0164
+      45a ->   46b      0.99305
+Excited State   7:      2.12543 eV   <S^2>: 0.0269
+      44a ->   45b      0.99560
+Excited State   8:      2.35919 eV   <S^2>: 1.0168
+      45a ->   49b      0.99601
+Excited State   9:      2.35946 eV   <S^2>: 1.0168
+      45a ->   50b     -0.99600
+Excited State  10:      2.63777 eV   <S^2>: 1.0378
+      42a ->   44b     -0.59077
+      44a ->   48b      0.78183
+      44a ->   58b     -0.10240
+=== Task 1: completed successfully ===
+Results saved to result_1.csv
+Job End Time: Tue Jul 14 22:28:16 CST 2026

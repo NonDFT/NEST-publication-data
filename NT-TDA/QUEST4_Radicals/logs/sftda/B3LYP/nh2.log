@@ -1,0 +1,25 @@
+converged SCF energy = -54.6644750450297  <S^2> = 0.75201362  2S+1 = 2.0020126
+Excitation energies (eV)
+[0.08302195 1.73999434 8.39895617 8.55088939 9.54840452 9.67094071
+ 9.86553312]
+Excited State   1:   A1 (State:   B1)      0.08302 eV   <S^2>: 0.7577
+       5a ->    5b      0.98633
+       5a ->    9b     -0.11945
+Excited State   2:   B1 (State:   A1)      1.73999 eV   <S^2>: 0.7548
+       4a ->    5b     -0.99209
+Excited State   3:   B1 (State:   A1)      8.39896 eV   <S^2>: 0.7528
+       5a ->    6b     -0.98585
+       5a ->   10b      0.13582
+Excited State   4:   A1 (State:   B1)      8.55089 eV   <S^2>: 1.7492
+       4a ->    6b     -0.98832
+       4a ->   10b      0.13943
+Excited State   5:   A2 (State:   B2)      9.54840 eV   <S^2>: 0.7521
+       3a ->    5b      0.22873
+       5a ->    7b     -0.96301
+       5a ->   11b      0.12939
+Excited State   6:   B2 (State:   A2)      9.67094 eV   <S^2>: 1.7508
+       4a ->    7b      0.99052
+       4a ->   11b     -0.13246
+Excited State   7:   A2 (State:   B2)      9.86553 eV   <S^2>: 0.7552
+       3a ->    5b     -0.96356
+       5a ->    7b     -0.23580

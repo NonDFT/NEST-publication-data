@@ -1,0 +1,121 @@
+
+=== Task 4: start ===
+Input file: xyz/4.xyz
+Functionals: ['svwn', 'pbe']
+deltaS values: [-1, 0]
+
+--- Functional 1/2: svwn ---
+Task 4: Running triplet ROKS with svwn...
+Task 4: ROKS with svwn converged.
+Task 4: Running NTTDA with svwn, deltaS=-1...
+Task 4: NTTDA with svwn, deltaS=-1 finished in 577.347465 s.
+Excited State   1:     -2.16696 eV
+    OO(1)   45 ->   44      0.99898
+Excited State   2:      0.01705 eV
+    OO(1)   44 ->   44     -0.70221
+    OO(1)   45 ->   45      0.70221
+Excited State   3:      0.89435 eV
+    CO(1)   43 ->   44     -0.99475
+Excited State   4:      1.02444 eV
+    CO(1)   42 ->   44      0.99452
+Excited State   5:      1.10586 eV
+    OV(1)   45 ->   46      0.99721
+Excited State   6:      1.19844 eV
+    OV(1)   45 ->   47      0.99756
+Excited State   7:      1.53083 eV
+    CO(1)   41 ->   44      0.99772
+Excited State   8:      2.03740 eV
+    CO(1)   40 ->   44      0.99704
+Excited State   9:      2.62502 eV
+    CO(1)   39 ->   44      0.98286
+    OV(1)   44 ->   47      0.15424
+Excited State  10:      2.72608 eV
+    CO(1)   37 ->   44     -0.12660
+    CO(1)   38 ->   44     -0.95551
+    OO(1)   44 ->   45      0.15166
+    OV(1)   44 ->   46      0.19798
+Results saved to results/svwn/deltaS_-1/result_4.csv
+Task 4: Running NTTDA with svwn, deltaS=0...
+Task 4: NTTDA with svwn, deltaS=0 finished in 535.128723 s.
+Excited State   1:     -0.02495 eV
+    OO(1)      0.99935
+Excited State   2:      0.77501 eV
+    OV(1)   45 ->   46     -0.99863
+Excited State   3:      0.82206 eV
+    CO(1)   43 ->   44     -0.99846
+Excited State   4:      0.85502 eV
+    OV(1)   45 ->   47      0.99827
+Excited State   5:      0.96577 eV
+    CO(1)   42 ->   44     -0.99822
+Excited State   6:      1.44283 eV
+    CO(1)   41 ->   44      0.99846
+Excited State   7:      1.97653 eV
+    CO(1)   40 ->   44     -0.99801
+Excited State   8:      2.34084 eV
+    CO(1)   39 ->   44      0.98595
+    OV(1)   44 ->   47      0.14377
+Excited State   9:      2.41645 eV
+    CO(1)   38 ->   44      0.98242
+    OV(1)   44 ->   46     -0.16969
+Excited State  10:      2.79914 eV
+    OV(1)   45 ->   48      0.99974
+Results saved to results/svwn/deltaS_0/result_4.csv
+
+--- Functional 2/2: pbe ---
+Task 4: Running triplet ROKS with pbe...
+Task 4: ROKS with pbe converged.
+Task 4: Running NTTDA with pbe, deltaS=-1...
+Task 4: NTTDA with pbe, deltaS=-1 finished in 1352.481642 s.
+Excited State   1:     -2.11638 eV
+    OO(1)   45 ->   44      0.99804
+Excited State   2:     -0.06609 eV
+    OO(1)   44 ->   44      0.69833
+    OO(1)   45 ->   45     -0.69833
+Excited State   3:      0.94740 eV
+    CO(1)   43 ->   44     -0.99610
+Excited State   4:      1.12307 eV
+    CO(1)   42 ->   44     -0.99574
+Excited State   5:      1.15917 eV
+    OV(1)   45 ->   46     -0.99513
+Excited State   6:      1.26991 eV
+    OV(1)   45 ->   47      0.99549
+Excited State   7:      1.64146 eV
+    CO(1)   41 ->   44     -0.99575
+Excited State   8:      2.19853 eV
+    CO(1)   40 ->   44      0.99459
+Excited State   9:      2.65424 eV
+    CO(1)   39 ->   44      0.97280
+    OV(1)   44 ->   47      0.19197
+Excited State  10:      2.68452 eV
+    OV(1)   45 ->   48      0.99944
+Results saved to results/pbe/deltaS_-1/result_4.csv
+Task 4: Running NTTDA with pbe, deltaS=0...
+Task 4: NTTDA with pbe, deltaS=0 finished in 1231.460707 s.
+Excited State   1:     -0.04812 eV
+    OO(1)      0.99885
+Excited State   2:      0.75533 eV
+    OV(1)   45 ->   46     -0.99750
+Excited State   3:      0.84238 eV
+    OV(1)   45 ->   47      0.99675
+Excited State   4:      0.90099 eV
+    CO(1)   43 ->   44      0.99806
+Excited State   5:      1.08542 eV
+    CO(1)   42 ->   44      0.99779
+Excited State   6:      1.57341 eV
+    CO(1)   41 ->   44      0.99746
+Excited State   7:      2.15716 eV
+    CO(1)   40 ->   44     -0.99662
+Excited State   8:      2.30171 eV
+    CO(1)   39 ->   44     -0.97818
+    OV(1)   44 ->   47     -0.17540
+Excited State   9:      2.38035 eV
+    CO(1)   38 ->   44     -0.97230
+    OV(1)   44 ->   46      0.20974
+Excited State  10:      2.61166 eV
+    OV(1)   45 ->   48     -0.99958
+Results saved to results/pbe/deltaS_0/result_4.csv
+
+=== Task 4: completed ===
+Successful calculations: 4
+Failed calculations: 0
+Job End Time: Mon Jul 20 16:32:13 CST 2026

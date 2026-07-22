@@ -1,0 +1,10 @@
+
+=== Task 0: start ===
+Input file: xyz/0.xyz
+Output file: result_0.csv
+Task 0: Running RKS...
+Task 0: RKS converged. Proceeding to triplet TDDFT...
+Task 0: TDDFT time = 3019.380474 s
+=== Task 0 completed successfully. ===
+Results saved to result_0.csv
+Job End Time: Tue Jul 14 10:30:36 CST 2026

@@ -1,0 +1,271 @@
+
+=== Task 3: start ===
+Input file: xyz/3.xyz
+Functionals: ['blyp', 'b3lyp', 'bhandhlyp', 'pbe0', 'cam-b3lyp', 'tpss']
+
+--- Functional 1/6: blyp ---
+Output file: results/blyp/result_3.csv
+Task 3: Running standard UKS calculation with blyp...
+Task 3: UKS with blyp converged; starting SF-TDA.
+Task 3: SF-TDA with blyp time = 8.945960 s
+Excited State   1:   B3 (State:    A)     -3.75938 eV   <S^2>: 0.0096
+       9a ->    8b      0.99217
+Excited State   2:    A (State:   B3)      0.06068 eV   <S^2>: 2.0117
+       7a ->    8b      0.12544
+       8a ->    8b      0.69286
+       9a ->    9b     -0.68975
+Excited State   3:    A (State:   B3)      1.72162 eV   <S^2>: 0.0564
+       8a ->    8b     -0.70592
+       9a ->    9b     -0.70582
+Excited State   4:   B2 (State:   B1)      1.99572 eV   <S^2>: 1.0053
+       9a ->   10b      0.99927
+Excited State   5:   B1 (State:   B2)      2.46368 eV   <S^2>: 1.0052
+       9a ->   11b      0.99911
+Excited State   6:    A (State:   B3)      2.53968 eV   <S^2>: 1.0046
+       9a ->   12b     -0.99735
+Excited State   7:   B3 (State:    A)      2.99515 eV   <S^2>: 1.0041
+       9a ->   13b      0.99359
+       9a ->   14b     -0.10051
+Excited State   8:   B3 (State:    A)      3.70217 eV   <S^2>: 1.0000
+       9a ->   13b     -0.10407
+       9a ->   14b     -0.99034
+Excited State   9:    A (State:   B3)      3.78539 eV   <S^2>: 0.9954
+       7a ->    8b      0.96928
+       9a ->    9b      0.11687
+       9a ->   19b     -0.16790
+Excited State  10:   B2 (State:   B1)      3.79685 eV   <S^2>: 1.0053
+       9a ->   15b     -0.99905
+Results saved to results/blyp/result_3.csv
+
+--- Functional 2/6: b3lyp ---
+Output file: results/b3lyp/result_3.csv
+Task 3: Running standard UKS calculation with b3lyp...
+Task 3: UKS with b3lyp converged; starting SF-TDA.
+Task 3: SF-TDA with b3lyp time = 13.257247 s
+Excited State   1:   B3 (State:    A)     -3.69746 eV   <S^2>: 0.0124
+       9a ->    8b      0.98624
+Excited State   2:    A (State:   B3)      0.07007 eV   <S^2>: 2.0143
+       7a ->    8b      0.17705
+       8a ->    8b      0.67724
+       9a ->   10b      0.65619
+       9a ->   17b      0.13238
+       9a ->   19b      0.18129
+Excited State   3:    A (State:   B3)      2.23783 eV   <S^2>: 0.1009
+       8a ->    8b      0.71091
+       9a ->   10b     -0.68874
+Excited State   4:   B2 (State:   B1)      2.45520 eV   <S^2>: 1.0073
+       9a ->    9b      0.98831
+       9a ->   18b     -0.12274
+Excited State   5:   B1 (State:   B2)      3.00438 eV   <S^2>: 1.0072
+       9a ->   11b      0.98726
+       9a ->   16b     -0.11534
+Excited State   6:    A (State:   B3)      3.05732 eV   <S^2>: 1.0060
+       9a ->   10b      0.10286
+       9a ->   12b     -0.98016
+       9a ->   17b      0.12418
+Excited State   7:   B3 (State:    A)      3.53626 eV   <S^2>: 1.0051
+       9a ->   13b      0.96225
+       9a ->   14b     -0.23787
+Excited State   8:    A (State:   B3)      4.18481 eV   <S^2>: 0.9760
+       7a ->    8b      0.94858
+       8a ->    8b     -0.11386
+       9a ->   10b     -0.19432
+       9a ->   19b      0.15250
+Excited State   9:   B3 (State:    A)      4.25848 eV   <S^2>: 0.9995
+       9a ->   13b      0.24393
+       9a ->   14b      0.95881
+Excited State  10:   B2 (State:   B1)      4.29514 eV   <S^2>: 1.0073
+       9a ->   15b     -0.99211
+Results saved to results/b3lyp/result_3.csv
+
+--- Functional 3/6: bhandhlyp ---
+Output file: results/bhandhlyp/result_3.csv
+Task 3: Running standard UKS calculation with bhandhlyp...
+Task 3: UKS with bhandhlyp converged; starting SF-TDA.
+Task 3: SF-TDA with bhandhlyp time = 15.896400 s
+Excited State   1:   B3 (State:    A)     -3.59477 eV   <S^2>: 0.0180
+       9a ->    8b      0.96906
+       9a ->   14b      0.12772
+Excited State   2:    A (State:   B3)      0.09271 eV   <S^2>: 2.0195
+       7a ->    8b      0.23731
+       8a ->    8b      0.64476
+       8a ->   14b      0.10343
+       9a ->   13b      0.53994
+       9a ->   19b      0.40482
+Excited State   3:   B2 (State:   B1)      2.91938 eV   <S^2>: 1.0111
+       9a ->    9b      0.94856
+       9a ->   15b      0.12345
+       9a ->   17b     -0.26783
+Excited State   4:    A (State:   B3)      2.96574 eV   <S^2>: 0.2093
+       7a ->    8b     -0.11115
+       8a ->    8b      0.71649
+       9a ->   13b     -0.61688
+       9a ->   19b     -0.26587
+Excited State   5:   B1 (State:   B2)      3.57468 eV   <S^2>: 1.0111
+       9a ->   10b     -0.94672
+       9a ->   16b      0.23418
+       9a ->   21b     -0.18367
+Excited State   6:    A (State:   B3)      3.57984 eV   <S^2>: 1.0075
+       9a ->   11b      0.93971
+       9a ->   18b     -0.30638
+Excited State   7:   B3 (State:    A)      4.08576 eV   <S^2>: 1.0072
+       9a ->    8b      0.13239
+       9a ->   12b      0.87062
+       9a ->   14b     -0.41504
+       9a ->   20b     -0.18550
+Excited State   8:    A (State:   B3)      4.74238 eV   <S^2>: 0.9334
+       7a ->    8b      0.89015
+       7a ->   14b      0.10785
+       8a ->    8b     -0.12173
+       9a ->   13b     -0.34701
+Excited State   9:   B2 (State:   B1)      4.80976 eV   <S^2>: 1.0110
+       9a ->    9b     -0.16782
+       9a ->   15b      0.96017
+       9a ->   17b     -0.12531
+       9a ->   26b     -0.10722
+       9a ->   27b     -0.10527
+Excited State  10:   B3 (State:    A)      4.85262 eV   <S^2>: 0.9997
+       9a ->    8b     -0.11870
+       9a ->   12b      0.42607
+       9a ->   14b      0.86959
+       9a ->   20b     -0.11768
+       9a ->   30b     -0.10766
+Results saved to results/bhandhlyp/result_3.csv
+
+--- Functional 4/6: pbe0 ---
+Output file: results/pbe0/result_3.csv
+Task 3: Running standard UKS calculation with pbe0...
+Task 3: UKS with pbe0 converged; starting SF-TDA.
+Task 3: SF-TDA with pbe0 time = 15.482417 s
+Excited State   1:   B3 (State:    A)     -3.55415 eV   <S^2>: 0.0150
+       8a ->   12b     -0.10827
+       9a ->    8b      0.98232
+Excited State   2:    A (State:   B3)      0.09274 eV   <S^2>: 2.0186
+       7a ->    8b     -0.22310
+       8a ->    8b     -0.66222
+       9a ->   12b      0.64582
+       9a ->   19b     -0.22352
+Excited State   3:    A (State:   B3)      2.63508 eV   <S^2>: 0.1406
+       8a ->    8b      0.71811
+       9a ->   12b      0.67819
+Excited State   4:   B2 (State:   B1)      2.80470 eV   <S^2>: 1.0098
+       9a ->    9b      0.98421
+       9a ->   17b     -0.15512
+Excited State   5:   B1 (State:   B2)      3.34547 eV   <S^2>: 1.0098
+       9a ->   10b     -0.97938
+       9a ->   16b      0.15711
+       9a ->   20b     -0.10469
+Excited State   6:    A (State:   B3)      3.41887 eV   <S^2>: 1.0087
+       9a ->   11b      0.97185
+       9a ->   12b     -0.10017
+       9a ->   18b     -0.18018
+Excited State   7:   B3 (State:    A)      3.89472 eV   <S^2>: 1.0082
+       9a ->   13b      0.92952
+       9a ->   14b     -0.33413
+       9a ->   21b     -0.11807
+Excited State   8:    A (State:   B3)      4.43688 eV   <S^2>: 0.9560
+       7a ->    8b     -0.92788
+       8a ->    8b      0.13933
+       9a ->   12b     -0.25963
+       9a ->   19b     -0.15976
+Excited State   9:   B3 (State:    A)      4.64344 eV   <S^2>: 1.0016
+       9a ->   13b      0.33772
+       9a ->   14b      0.92648
+Excited State  10:   B2 (State:   B1)      4.66960 eV   <S^2>: 1.0096
+       9a ->   15b      0.98708
+Results saved to results/pbe0/result_3.csv
+
+--- Functional 5/6: cam-b3lyp ---
+Output file: results/cam-b3lyp/result_3.csv
+Task 3: Running standard UKS calculation with cam-b3lyp...
+Task 3: UKS with cam-b3lyp converged; starting SF-TDA.
+Task 3: SF-TDA with cam-b3lyp time = 41.852407 s
+Excited State   1:   B3 (State:    A)     -3.69363 eV   <S^2>: 0.0131
+       9a ->    8b      0.97849
+       9a ->   14b      0.10559
+Excited State   2:    A (State:   B3)      0.06883 eV   <S^2>: 2.0144
+       7a ->    8b     -0.21106
+       8a ->    8b     -0.66145
+       9a ->   13b     -0.57100
+       9a ->   18b     -0.12129
+       9a ->   19b     -0.36271
+Excited State   3:    A (State:   B3)      2.46236 eV   <S^2>: 0.1412
+       8a ->    8b     -0.71725
+       9a ->   13b      0.62588
+       9a ->   19b      0.25925
+Excited State   4:   B2 (State:   B1)      2.75600 eV   <S^2>: 1.0085
+       9a ->    9b      0.94040
+       9a ->   15b      0.13500
+       9a ->   17b     -0.29196
+Excited State   5:    A (State:   B3)      3.42279 eV   <S^2>: 1.0062
+       9a ->   11b     -0.92851
+       9a ->   18b      0.33248
+Excited State   6:   B1 (State:   B2)      3.43252 eV   <S^2>: 1.0086
+       9a ->   10b     -0.93687
+       9a ->   16b      0.25993
+       9a ->   21b     -0.19947
+Excited State   7:   B3 (State:    A)      3.90743 eV   <S^2>: 1.0054
+       9a ->    8b     -0.11074
+       9a ->   12b     -0.85446
+       9a ->   14b      0.44888
+       9a ->   20b      0.19542
+Excited State   8:    A (State:   B3)      4.35088 eV   <S^2>: 0.9423
+       7a ->    8b     -0.93135
+       8a ->    8b      0.10883
+       9a ->   11b      0.11224
+       9a ->   13b      0.26855
+Excited State   9:   B2 (State:   B1)      4.64051 eV   <S^2>: 1.0084
+       9a ->    9b     -0.18206
+       9a ->   15b      0.95397
+       9a ->   17b     -0.11921
+       9a ->   22b     -0.10126
+       9a ->   26b     -0.12215
+       9a ->   27b     -0.11054
+Excited State  10:   B3 (State:    A)      4.70491 eV   <S^2>: 0.9982
+       9a ->   12b      0.44488
+       9a ->   14b      0.85738
+       9a ->   20b     -0.15664
+       9a ->   30b     -0.11171
+Results saved to results/cam-b3lyp/result_3.csv
+
+--- Functional 6/6: tpss ---
+Output file: results/tpss/result_3.csv
+Task 3: Running standard UKS calculation with tpss...
+Task 3: UKS with tpss converged; starting SF-TDA.
+Task 3: SF-TDA with tpss time = 24.887033 s
+Excited State   1:   B3 (State:    A)     -3.53470 eV   <S^2>: 0.0149
+       8a ->    9b      0.11327
+       9a ->    8b      0.98663
+Excited State   2:    A (State:   B3)      0.09822 eV   <S^2>: 2.0189
+       7a ->    8b      0.17988
+       8a ->    8b      0.67846
+       9a ->    9b      0.68019
+       9a ->   19b      0.14202
+Excited State   3:    A (State:   B3)      2.34783 eV   <S^2>: 0.0967
+       8a ->    8b     -0.70763
+       9a ->    9b      0.70259
+Excited State   4:   B2 (State:   B1)      2.49117 eV   <S^2>: 1.0089
+       9a ->   10b      0.99917
+Excited State   5:   B1 (State:   B2)      2.93987 eV   <S^2>: 1.0088
+       9a ->   11b     -0.99904
+Excited State   6:    A (State:   B3)      3.04914 eV   <S^2>: 1.0065
+       9a ->   12b      0.99660
+Excited State   7:   B3 (State:    A)      3.48642 eV   <S^2>: 1.0073
+       9a ->   13b     -0.98766
+       9a ->   14b      0.14479
+Excited State   8:   B3 (State:    A)      4.21524 eV   <S^2>: 1.0011
+       9a ->   13b     -0.14945
+       9a ->   14b     -0.98244
+Excited State   9:    A (State:   B3)      4.29576 eV   <S^2>: 0.9926
+       7a ->    8b      0.93901
+       8a ->    8b     -0.14368
+       9a ->    9b     -0.16652
+       9a ->   19b      0.23785
+Excited State  10:   B2 (State:   B1)      4.34350 eV   <S^2>: 1.0088
+       9a ->   15b      0.99928
+Results saved to results/tpss/result_3.csv
+
+=== Task 3: completed ===
+Successful calculations: 6
+Failed calculations: 0
+Job End Time: Mon Jul 20 18:13:47 CST 2026
