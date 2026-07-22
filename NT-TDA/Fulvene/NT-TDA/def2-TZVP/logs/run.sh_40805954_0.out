@@ -1,0 +1,407 @@
+
+=== Task 0: start ===
+Input file: xyz/0.xyz
+Functionals: ['b3lyp', 'bhandhlyp', 'cam-b3lyp', 'm06-2x']
+deltaS values: [-1, 0]
+
+--- Functional 1/4: b3lyp ---
+Task 0: Running triplet ROKS with b3lyp...
+Task 0: ROKS with b3lyp converged.
+Task 0: Running NTTDA with b3lyp, deltaS=-1...
+Task 0: NTTDA with b3lyp, deltaS=-1 finished in 265.790021 s.
+Excited State   1:     -2.64045 eV
+    CO(1)   20 ->   21     -0.19675
+    OO(1)   22 ->   21      0.96498
+Excited State   2:      0.51229 eV
+    CO(1)   18 ->   22     -0.11012
+    OO(1)   21 ->   21      0.68352
+    OO(1)   22 ->   22     -0.68352
+    OV(1)   22 ->   25      0.16873
+Excited State   3:      2.05694 eV
+    CO(1)   18 ->   21     -0.15653
+    CO(1)   20 ->   21      0.93451
+    CV(1)   20 ->   23      0.13629
+    OO(1)   22 ->   21      0.21220
+    OV(1)   22 ->   23     -0.16659
+Excited State   4:      3.56952 eV
+    CO(1)   14 ->   21     -0.18612
+    CO(1)   19 ->   21     -0.97472
+Excited State   5:      3.60712 eV
+    CO(1)   18 ->   21      0.50713
+    CO(1)   20 ->   21      0.16469
+    OO(1)   21 ->   22     -0.70410
+    OV(1)   21 ->   25     -0.12000
+    OV(1)   22 ->   23      0.42919
+Excited State   6:      4.07043 eV
+    CO(1)   20 ->   22     -0.92851
+    OO(1)   21 ->   21     -0.10925
+    OO(1)   22 ->   22      0.10925
+    OV(1)   22 ->   25      0.29323
+Excited State   7:      4.22354 eV
+    CO(1)   16 ->   21      0.46010
+    CO(1)   17 ->   21      0.86765
+    CV(1)   17 ->   23      0.11242
+Excited State   8:      4.35683 eV
+    CV(1)   20 ->   24     -0.11271
+    OV(1)   22 ->   24      0.98338
+Excited State   9:      4.45739 eV
+    CO(1)   18 ->   21     -0.11553
+    CO(1)   20 ->   21     -0.20522
+    CV(1)   18 ->   23     -0.12701
+    CV(1)   20 ->   23      0.21917
+    OO(1)   21 ->   22     -0.58004
+    OV(1)   22 ->   23     -0.72565
+Excited State  10:      4.69120 eV
+    CO(1)   13 ->   21     -0.13537
+    CO(1)   16 ->   21     -0.86566
+    CO(1)   17 ->   21      0.45792
+Results saved to results/b3lyp/deltaS_-1/result_0.csv
+Task 0: Running NTTDA with b3lyp, deltaS=0...
+Task 0: NTTDA with b3lyp, deltaS=0 finished in 275.232326 s.
+Excited State   1:     -0.18643 eV
+    OO(1)      0.99381
+Excited State   2:      0.57325 eV
+    CO(1)   20 ->   21     -0.98090
+    CV(1)   20 ->   23     -0.10871
+    OV(1)   22 ->   23      0.11177
+Excited State   3:      2.82799 eV
+    CO(1)   18 ->   21      0.51137
+    CO(1)   20 ->   21      0.15500
+    CV(1)   20 ->   23     -0.18576
+    OV(1)   22 ->   23      0.81498
+Excited State   4:      3.40592 eV
+    CO(1)   14 ->   21      0.15137
+    CO(1)   19 ->   21      0.98188
+Excited State   5:      3.56086 eV
+    CO(1)   20 ->   22     -0.84310
+    OV(1)   22 ->   25      0.51301
+Excited State   6:      4.07245 eV
+    CO(1)   18 ->   21      0.83639
+    OV(1)   22 ->   23     -0.52714
+Excited State   7:      4.10403 eV
+    CO(1)   16 ->   21      0.41866
+    CO(1)   17 ->   21      0.89274
+Excited State   8:      4.27259 eV
+    OV(1)   22 ->   24      0.98392
+    OV(1)   22 ->   26      0.10009
+Excited State   9:      4.32982 eV
+    CO(1)   20 ->   22     -0.50357
+    CV(1)   20 ->   25      0.10026
+    OV(1)   21 ->   23      0.11167
+    OV(1)   22 ->   25     -0.84221
+Excited State  10:      4.50724 eV
+    CO(1)   13 ->   21     -0.11821
+    CO(1)   16 ->   21     -0.89136
+    CO(1)   17 ->   21      0.42008
+Results saved to results/b3lyp/deltaS_0/result_0.csv
+
+--- Functional 2/4: bhandhlyp ---
+Task 0: Running triplet ROKS with bhandhlyp...
+Task 0: ROKS with bhandhlyp converged.
+Task 0: Running NTTDA with bhandhlyp, deltaS=-1...
+Task 0: NTTDA with bhandhlyp, deltaS=-1 finished in 328.942802 s.
+Excited State   1:     -2.75409 eV
+    CO(1)   20 ->   21     -0.27735
+    OO(1)   21 ->   22      0.12396
+    OO(1)   22 ->   21      0.93073
+Excited State   2:      0.50466 eV
+    CO(1)   18 ->   22      0.16085
+    CO(1)   20 ->   22      0.11268
+    OO(1)   21 ->   21     -0.66460
+    OO(1)   22 ->   22      0.66460
+    OV(1)   22 ->   27     -0.20564
+Excited State   3:      2.83068 eV
+    CO(1)   18 ->   21     -0.36284
+    CO(1)   20 ->   21      0.73612
+    CV(1)   20 ->   24      0.20233
+    OO(1)   21 ->   22      0.25498
+    OO(1)   22 ->   21      0.24701
+    OV(1)   21 ->   27      0.11058
+    OV(1)   22 ->   24     -0.35367
+Excited State   4:      4.09491 eV
+    CO(1)   18 ->   21     -0.34034
+    CO(1)   20 ->   21     -0.44455
+    OO(1)   21 ->   22      0.74291
+    OO(1)   22 ->   21     -0.22550
+    OV(1)   21 ->   27      0.11390
+    OV(1)   22 ->   24     -0.19405
+    OV(1)   22 ->   38     -0.10276
+Excited State   5:      4.23482 eV
+    CO(1)   14 ->   21      0.28728
+    CO(1)   15 ->   21     -0.11152
+    CO(1)   19 ->   21      0.93405
+Excited State   6:      4.43183 eV
+    CO(1)   18 ->   22      0.11608
+    CO(1)   20 ->   22      0.89453
+    OO(1)   21 ->   21      0.14970
+    OO(1)   22 ->   22     -0.14970
+    OV(1)   22 ->   27     -0.31992
+Excited State   7:      4.63637 eV
+    CO(1)   16 ->   21      0.52105
+    CO(1)   17 ->   21      0.80218
+    CV(1)   16 ->   24      0.10298
+    CV(1)   17 ->   24      0.17545
+Excited State   8:      4.71917 eV
+    CV(1)   20 ->   23     -0.14472
+    OV(1)   22 ->   23      0.94769
+    OV(1)   22 ->   25      0.19349
+    OV(1)   22 ->   29      0.10445
+Excited State   9:      5.11300 eV
+    CV(1)   18 ->   25     -0.10992
+    CV(1)   20 ->   23     -0.14313
+    OV(1)   22 ->   23      0.19053
+    OV(1)   22 ->   25     -0.91250
+    OV(1)   22 ->   29     -0.25569
+Excited State  10:      5.31621 eV
+    CO(1)   20 ->   21     -0.37615
+    CV(1)   18 ->   24     -0.13833
+    CV(1)   20 ->   24      0.27294
+    OO(1)   21 ->   22     -0.40945
+    OV(1)   22 ->   24     -0.75666
+Results saved to results/bhandhlyp/deltaS_-1/result_0.csv
+Task 0: Running NTTDA with bhandhlyp, deltaS=0...
+Task 0: NTTDA with bhandhlyp, deltaS=0 finished in 365.271644 s.
+Excited State   1:     -0.34338 eV
+    OO(1)      0.98803
+Excited State   2:      0.68853 eV
+    CO(1)   18 ->   21     -0.13970
+    CO(1)   20 ->   21      0.94807
+    CV(1)   20 ->   24      0.16077
+    OV(1)   22 ->   24     -0.18335
+Excited State   3:      2.91975 eV
+    CO(1)   18 ->   21      0.53393
+    CO(1)   20 ->   21      0.27587
+    CV(1)   20 ->   24     -0.23586
+    OV(1)   22 ->   24      0.74099
+Excited State   4:      3.64103 eV
+    CO(1)   20 ->   22      0.78738
+    OV(1)   22 ->   27     -0.56590
+    OV(1)   22 ->   41     -0.12617
+Excited State   5:      4.09272 eV
+    CO(1)   14 ->   21      0.26126
+    CO(1)   15 ->   21     -0.11346
+    CO(1)   19 ->   21      0.94475
+Excited State   6:      4.53490 eV
+    CO(1)   16 ->   21     -0.51259
+    CO(1)   17 ->   21     -0.81585
+    CV(1)   17 ->   24     -0.14697
+Excited State   7:      4.62243 eV
+    CO(1)   18 ->   21     -0.79649
+    OV(1)   21 ->   27      0.12809
+    OV(1)   22 ->   24      0.56092
+Excited State   8:      4.64948 eV
+    CV(1)   20 ->   23     -0.12132
+    OV(1)   22 ->   23      0.95446
+    OV(1)   22 ->   25      0.18618
+Excited State   9:      4.68822 eV
+    CO(1)   20 ->   22     -0.55357
+    CV(1)   20 ->   27      0.13002
+    OV(1)   21 ->   24      0.18442
+    OV(1)   22 ->   27     -0.77957
+Excited State  10:      5.10284 eV
+    CV(1)   20 ->   23      0.11756
+    OV(1)   22 ->   23     -0.16927
+    OV(1)   22 ->   25      0.92229
+    OV(1)   22 ->   29      0.24009
+Results saved to results/bhandhlyp/deltaS_0/result_0.csv
+
+--- Functional 3/4: cam-b3lyp ---
+Task 0: Running triplet ROKS with cam-b3lyp...
+Task 0: ROKS with cam-b3lyp converged.
+Task 0: Running NTTDA with cam-b3lyp, deltaS=-1...
+Task 0: NTTDA with cam-b3lyp, deltaS=-1 finished in 584.622111 s.
+Excited State   1:     -2.71823 eV
+    CO(1)   20 ->   21     -0.26772
+    OO(1)   21 ->   22      0.10397
+    OO(1)   22 ->   21      0.94170
+Excited State   2:      0.48069 eV
+    CO(1)   18 ->   22      0.14083
+    OO(1)   21 ->   21     -0.67422
+    OO(1)   22 ->   22      0.67422
+    OV(1)   22 ->   27     -0.18817
+Excited State   3:      2.62457 eV
+    CO(1)   18 ->   21      0.29471
+    CO(1)   20 ->   21     -0.80663
+    CV(1)   20 ->   23      0.17344
+    OO(1)   21 ->   22     -0.18897
+    OO(1)   22 ->   21     -0.25626
+    OV(1)   22 ->   23     -0.32619
+Excited State   4:      3.86413 eV
+    CO(1)   14 ->   21     -0.28101
+    CO(1)   19 ->   21     -0.94418
+Excited State   5:      3.87561 eV
+    CO(1)   18 ->   21     -0.40469
+    CO(1)   20 ->   21     -0.37103
+    OO(1)   21 ->   22      0.76072
+    OO(1)   22 ->   21     -0.17658
+    OV(1)   21 ->   27      0.12987
+    OV(1)   22 ->   23      0.22043
+Excited State   6:      4.22801 eV
+    CO(1)   18 ->   22      0.12002
+    CO(1)   20 ->   22      0.89076
+    OO(1)   21 ->   21      0.12973
+    OO(1)   22 ->   22     -0.12973
+    OV(1)   22 ->   27     -0.35900
+Excited State   7:      4.31385 eV
+    CO(1)   16 ->   21      0.49608
+    CO(1)   17 ->   21      0.83627
+    CV(1)   17 ->   23     -0.14582
+Excited State   8:      4.75929 eV
+    CV(1)   20 ->   24     -0.13024
+    OV(1)   22 ->   24      0.94129
+    OV(1)   22 ->   25      0.23139
+    OV(1)   22 ->   29      0.10407
+Excited State   9:      5.00556 eV
+    CO(1)   13 ->   21     -0.20790
+    CO(1)   16 ->   21     -0.82124
+    CO(1)   17 ->   21      0.48563
+    CO(1)   19 ->   22      0.14031
+Excited State  10:      5.00756 eV
+    CO(1)   20 ->   21      0.34089
+    CV(1)   18 ->   23     -0.13187
+    CV(1)   20 ->   23      0.28344
+    OO(1)   21 ->   22      0.41742
+    OV(1)   22 ->   23     -0.76802
+Results saved to results/cam-b3lyp/deltaS_-1/result_0.csv
+Task 0: Running NTTDA with cam-b3lyp, deltaS=0...
+Task 0: NTTDA with cam-b3lyp, deltaS=0 finished in 619.479198 s.
+Excited State   1:     -0.25380 eV
+    OO(1)      0.99079
+Excited State   2:      0.62213 eV
+    CO(1)   18 ->   21     -0.11047
+    CO(1)   20 ->   21      0.96671
+    CV(1)   20 ->   23     -0.12855
+    OV(1)   22 ->   23      0.14853
+Excited State   3:      2.89742 eV
+    CO(1)   18 ->   21     -0.53186
+    CO(1)   20 ->   21     -0.22114
+    CV(1)   20 ->   23     -0.24242
+    OV(1)   22 ->   23      0.76281
+Excited State   4:      3.59033 eV
+    CO(1)   20 ->   22      0.78148
+    OV(1)   22 ->   27     -0.58665
+    OV(1)   22 ->   41     -0.10852
+Excited State   5:      3.71480 eV
+    CO(1)   14 ->   21      0.25495
+    CO(1)   19 ->   21      0.95336
+Excited State   6:      4.20560 eV
+    CO(1)   16 ->   21      0.47747
+    CO(1)   17 ->   21      0.85112
+    CV(1)   17 ->   23     -0.12164
+Excited State   7:      4.47808 eV
+    CO(1)   18 ->   21     -0.80952
+    OV(1)   21 ->   27      0.12548
+    OV(1)   22 ->   23     -0.55056
+Excited State   8:      4.61191 eV
+    CO(1)   20 ->   22      0.57261
+    CV(1)   20 ->   27     -0.10976
+    OV(1)   21 ->   23      0.19129
+    OV(1)   22 ->   27      0.77223
+Excited State   9:      4.68590 eV
+    CV(1)   20 ->   24     -0.11027
+    OV(1)   22 ->   24      0.95010
+    OV(1)   22 ->   25      0.21731
+Excited State  10:      4.81991 eV
+    CO(1)   13 ->   21      0.19364
+    CO(1)   16 ->   21      0.84016
+    CO(1)   17 ->   21     -0.47400
+Results saved to results/cam-b3lyp/deltaS_0/result_0.csv
+
+--- Functional 4/4: m06-2x ---
+Task 0: Running triplet ROKS with m06-2x...
+Task 0: ROKS with m06-2x converged.
+Task 0: Running NTTDA with m06-2x, deltaS=-1...
+Task 0: NTTDA with m06-2x, deltaS=-1 finished in 564.291435 s.
+Excited State   1:     -2.82250 eV
+    CO(1)   20 ->   21     -0.24855
+    OO(1)   22 ->   21      0.95379
+Excited State   2:      0.37596 eV
+    CO(1)   18 ->   22      0.12734
+    OO(1)   21 ->   21     -0.68285
+    OO(1)   22 ->   22      0.68285
+    OV(1)   22 ->   27     -0.15652
+Excited State   3:      2.40932 eV
+    CO(1)   18 ->   21      0.22407
+    CO(1)   20 ->   21     -0.86215
+    CV(1)   20 ->   23     -0.13365
+    OO(1)   21 ->   22     -0.17247
+    OO(1)   22 ->   21     -0.25014
+    OV(1)   22 ->   23      0.27572
+Excited State   4:      3.71947 eV
+    CO(1)   18 ->   21     -0.39175
+    CO(1)   20 ->   21     -0.32968
+    OO(1)   21 ->   22      0.77804
+    OO(1)   22 ->   21     -0.10902
+    OV(1)   21 ->   27      0.12695
+    OV(1)   22 ->   23     -0.29229
+Excited State   5:      3.79615 eV
+    CO(1)   14 ->   21     -0.28060
+    CO(1)   19 ->   21     -0.94599
+Excited State   6:      4.08833 eV
+    CO(1)   18 ->   22      0.11565
+    CO(1)   20 ->   22      0.84630
+    OO(1)   21 ->   21      0.10136
+    OO(1)   22 ->   22     -0.10136
+    OV(1)   22 ->   27     -0.47603
+Excited State   7:      4.17332 eV
+    CO(1)   16 ->   21     -0.47639
+    CO(1)   17 ->   21     -0.84997
+    CV(1)   17 ->   23     -0.14676
+Excited State   8:      4.51837 eV
+    OV(1)   22 ->   24      0.92998
+    OV(1)   22 ->   25      0.29462
+Excited State   9:      4.65649 eV
+    CO(1)   20 ->   21      0.24354
+    CV(1)   18 ->   23      0.11508
+    CV(1)   20 ->   23     -0.23776
+    OO(1)   21 ->   22      0.38853
+    OV(1)   22 ->   23      0.83965
+Excited State  10:      4.95372 eV
+    CO(1)   13 ->   21      0.21424
+    CO(1)   16 ->   21      0.83178
+    CO(1)   17 ->   21     -0.46360
+    CO(1)   19 ->   22      0.14785
+Results saved to results/m06-2x/deltaS_-1/result_0.csv
+Task 0: Running NTTDA with m06-2x, deltaS=0...
+Task 0: NTTDA with m06-2x, deltaS=0 finished in 504.357202 s.
+Excited State   1:     -0.16521 eV
+    OO(1)      0.99362
+Excited State   2:      0.70377 eV
+    CO(1)   20 ->   21      0.97748
+    OV(1)   22 ->   23     -0.11391
+Excited State   3:      3.01229 eV
+    CO(1)   18 ->   21      0.50441
+    CO(1)   20 ->   21      0.17102
+    CV(1)   20 ->   23     -0.21978
+    OV(1)   22 ->   23      0.80170
+Excited State   4:      3.58634 eV
+    CO(1)   14 ->   21      0.25623
+    CO(1)   19 ->   21      0.95582
+Excited State   5:      3.60785 eV
+    CO(1)   20 ->   22      0.76024
+    OV(1)   22 ->   27     -0.61957
+Excited State   6:      4.02928 eV
+    CO(1)   16 ->   21      0.47182
+    CO(1)   17 ->   21      0.85628
+    CV(1)   17 ->   23      0.12300
+Excited State   7:      4.35865 eV
+    CO(1)   18 ->   21     -0.83032
+    OV(1)   21 ->   27      0.10936
+    OV(1)   22 ->   23      0.52116
+Excited State   8:      4.48398 eV
+    CO(1)   20 ->   22      0.60979
+    OV(1)   21 ->   23     -0.16326
+    OV(1)   22 ->   27      0.75401
+Excited State   9:      4.57511 eV
+    OV(1)   22 ->   24      0.94142
+    OV(1)   22 ->   25      0.25225
+Excited State  10:      4.63791 eV
+    CO(1)   13 ->   21      0.18700
+    CO(1)   16 ->   21      0.84586
+    CO(1)   17 ->   21     -0.46905
+Results saved to results/m06-2x/deltaS_0/result_0.csv
+
+=== Task 0: completed ===
+Successful calculations: 8
+Failed calculations: 0
+Job End Time: Tue Jul 21 15:48:51 CST 2026
