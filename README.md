@@ -24,4 +24,8 @@ Each publication directory should contain:
 
 ## License
 
-Please refer to the corresponding publication when using these data.
+Unless otherwise noted, original research data and documentation in this repository are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0). Original code and scripts are licensed under the [Apache License 2.0](LICENSE-APACHE-2.0).
+
+Third-party materials remain subject to their original terms.
+
+If you use these data or scripts in your research, please cite the corresponding publication.
