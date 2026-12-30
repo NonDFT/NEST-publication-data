@@ -1,0 +1,70 @@
+{
+  "method": "NT-TDA (SAOSCF doublet reference, deltaS=0)",
+  "xc": "B3LYP",
+  "basis": "aug-cc-pVTZ",
+  "grid_level": 5,
+  "states": {
+    "n2_ground": {
+      "state": "n2_ground",
+      "label": "1²Σg⁺",
+      "system": "N2+",
+      "energy_Eh": -108.99216955530352,
+      "gradient_max": 8.378622249964086e-06,
+      "R_NN": 1.105392242012781,
+      "Te": 0.0
+    },
+    "n2_2Sigma_u": {
+      "state": "n2_2Sigma_u",
+      "label": "2²Σu⁺",
+      "system": "N2+",
+      "energy_Eh": -108.73279961758699,
+      "gradient_max": 5.322286075470917e-07,
+      "R_NN": 1.2564113684506806,
+      "Te": 7.057815555802293
+    },
+    "ch2o_ground": {
+      "state": "ch2o_ground",
+      "label": "1²B₁",
+      "system": "CH2O+",
+      "energy_Eh": -114.15613711885223,
+      "gradient_max": 1.2081191291257731e-06,
+      "R_CO": 1.1864935002853165,
+      "mean_R_CH": 1.1201101093988783,
+      "HCH": 119.31760960197106,
+      "Te": 0.0
+    },
+    "ch2o_1B2": {
+      "state": "ch2o_1B2",
+      "label": "1²B₂",
+      "system": "CH2O+",
+      "energy_Eh": -114.04323167497076,
+      "gradient_max": 1.3674426788401473e-06,
+      "R_CO": 1.3425579283531768,
+      "mean_R_CH": 1.0960926967419764,
+      "HCH": 123.41087629783493,
+      "Te": 3.0723136427334947
+    },
+    "ch2o_1A1": {
+      "state": "ch2o_1A1",
+      "label": "1²A₁",
+      "system": "CH2O+",
+      "energy_Eh": -113.98055115458622,
+      "gradient_max": 3.186295544174711e-06,
+      "R_CO": 1.2753010172005992,
+      "mean_R_CH": 1.1079633188693392,
+      "HCH": 132.91575684122805,
+      "Te": 4.777937493016525
+    },
+    "ch2o_2B2": {
+      "state": "ch2o_2B2",
+      "label": "2²B₂",
+      "system": "CH2O+",
+      "energy_Eh": -113.95739195019914,
+      "gradient_max": 7.510090321231899e-06,
+      "R_CO": 1.2083731612719377,
+      "mean_R_CH": 1.1577221503070785,
+      "HCH": 87.33778182180369,
+      "Te": 5.408131548743268
+    }
+  }
+}
