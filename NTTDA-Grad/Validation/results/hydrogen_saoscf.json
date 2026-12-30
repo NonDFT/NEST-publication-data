@@ -1,0 +1,21 @@
+{
+  "nest_version": "0.2.0",
+  "basis": "cc-pVTZ",
+  "xc": "PBE",
+  "methods": {
+    "ROKS": {
+      "alpha_1s_Eh": -0.27762323536504574,
+      "beta_1s_Eh": 28.87843175900703,
+      "lowest_excitation_eV": -368.269216256656
+    },
+    "UKS": {
+      "alpha_1s_Eh": -0.2776244979401906,
+      "beta_1s_Eh": 28.87847125716593,
+      "lowest_canonical_beta_Eh": 1.2716456460586656
+    },
+    "SAOSCF": {
+      "canonical_1s_Eh": -0.2358237559848716,
+      "lowest_excitation_eV": -0.0417301504463974
+    }
+  }
+}
